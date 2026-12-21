@@ -1,60 +1,132 @@
 ---
 title: MetaCentrum policies and conditions
+description: Who can use MetaCentrum, which rules you agree to, and what you can expect from the service.
 ---
+import { Cards, Card } from 'fumadocs-ui/components/card';
+import { Server, Briefcase } from 'lucide-react';
 
-## Purpose and goals of MetaCentrum
+This page summarizes the rules for using MetaCentrum: who can get access, which policies you agree to, and what the service does and does not guarantee. The linked policy documents are binding. If this summary and a policy differ, the policy applies.
 
-MetaCentrum is operated by [CESNET](https://www.cesnet.cz/), Association of Legal Entities (further referred to as “CESNET” or “the MetaCentrum Administrator”).
+<Callout type="info" title="In short">
 
-MetaCentrum’s mission consists in providing computing, storage and software resources to users, who employ those resources for research, development and education.
+- Use MetaCentrum only for the purposes and under the conditions set out in the [MetaCentrum AUP](policies/aup).
+- Access is **free of charge** for members of Czech academic and non-commercial research institutions.
+- **Acknowledge MetaCentrum** in every publication that used its resources.
+- Never share your account or credentials.
+- Services come **without warranty** or a guaranteed service level.
+- Questions? Write to [meta@cesnet.cz](mailto:meta@cesnet.cz).
 
-MetaCentrum services include the operation of the e-infrastructure and entrusted computing and storage resources, centralized management of hardware and software, support of user communities, and development of infrastructure services, integration with the European e-infrastructure EGI, and the EOSC federation.
+</Callout>
+
+## About MetaCentrum
+
+MetaCentrum is operated by [CESNET](https://www.cesnet.cz/), Association of Legal Entities. In the policies, it is referred to as "CESNET" or "the MetaCentrum Administrator".
+
+MetaCentrum provides computing, storage and software resources that users employ for research, development and education. Its services include:
+
+- operating the e-infrastructure and the entrusted computing and storage resources for research and development,
+- central management of hardware and software,
+- support for user communities,
+- development of infrastructure services,
+- integration with the European e-infrastructure EGI and the EOSC federation.
+
+## Who can use MetaCentrum
+
+| Who you are | Access |
+| --- | --- |
+| Member of a Czech academic or non-commercial research institution, with research or educational goals | **Free of charge**, as long as your goals comply with the [Terms and Conditions for Access to the CESNET e-Infrastructure](https://www.cesnet.cz/en/conditions) |
+| Foreign colleague or collaborator not affiliated with a Czech research institution | **By prior arrangement only.** Contact [meta@cesnet.cz](mailto:meta@cesnet.cz) first. |
+| Commercial user | Limited, with prior approval. See the [Rules of Commercial Use](policies/commercial). |
+
+
+## Acknowledgements and publications
+
+[Acknowledging](../access/account#acknowledgements-and-publications) MetaCentrum in your publications is **mandatory**. Acknowledged publications are reported to the funders who finance further development of the infrastructure, and registering them gives you higher priority in the fairshare system.
+
+## Account 
+
+
 
 
 ## Rules governing user access to MetaCentrum
 
-Users may use MetaCentrum resources only for the purposes and under the conditions stipulated in the [MetaCentrum AUP](policies/aup).
 
-Access to the MetaCentrum infrastructure is free of charge for members of academic and non-commercial Czech research institutions with research or educational objectives that comply with the [Terms and Conditions for Access to the CESNET e-Infrastructure](https://www.cesnet.cz/en/conditions).
 
-Guidelines for mandatory acknowledgements of the use of MetaCentrum in papers are available at the [Acknowledgements and publications](../access/account#acknowledgements-and-publications).
+### Rules for every user
 
-Foreign colleagues and collaborators who are not affiliated with a Czech research institution can also use the MetaCentrum computing  capacity, but only by prior arrangement.
+1. **[MetaCentrum Acceptable Use Policy (AUP)](policies/aup)**: the main policy. You may use MetaCentrum resources only for the purposes and under the conditions it sets.
+2. **[Technical and Operational Rules under the MetaCentrum AUP](policies/procedures)**: practical rules, typical user scenarios, and answers to common questions about what counts as legitimate use. {/*(Technical terms, FAQ) – see https://owncloud.cesnet.cz/index.php/f/647812861 */}
+3. **[Terms and Conditions for Access to the CESNET e-Infrastructure](https://www.cesnet.cz/en/conditions)**: your research or educational goals must comply with these.
+4. **[e-INFRA CZ terms](https://www.e-infra.cz/cs/file/8c17a18b8d2d21bade1fe2b4b0efe81c/525/20210408_Podminky_e-INFRA-CZ_EN.pdf)**: every MetaCentrum user automatically becomes a member of the [e-INFRA CZ](https://www.e-infra.cz) e-infrastructure and is bound by its terms.
 
-MetaCentrum users also automatically become members of the e-INFRA CZ e-infrastructure (https://www.e-infra.cz), therefore they are bound by the
-[e-INFRA CZ terms](https://www.e-infra.cz/cs/file/8c17a18b8d2d21bade1fe2b4b0efe81c/525/20210408_Podminky_e-INFRA-CZ_EN.pdf).
+### Additional rules depending on how you access MetaCentrum
 
-Whenever you access MetaCentrum using authentication through the CESiD AAI, you must comply with the [CESiD Acceptable Use Policy](https://www.cesnet.cz/en/cesid-aup).
+| If you | You must also follow |
+| --- | --- |
+| log in through the CESiD AAI | [CESiD Acceptable Use Policy](https://www.cesnet.cz/en/cesid-aup) |
+| use MetaCentrum as part of services provided by the Czech EOSC Node | [EOSC Node Czechia AUP](https://www.eosc.cz/media/4245060/aup_eosc_node_czechia-2.pdf) |
+| are a member of the [ELIXIR CZ](./elixir) computation group | [ELIXIR usage rules](https://www.elixir-europe.org/services/compute/aai/aup) |
 
-If you use MetaCentrum as part of services provided by the Czech EOSC Node, you must comply with its [AUP](https://www.eosc.cz/media/4245060/aup_eosc_node_czechia-2.pdf). 
-
-Personal data processing conforms with the Personal Data Processing specification published at [CESNET web page](https://www.cesnet.cz/en/gdpr).
-
-All user documentation is available at (https://docs.metacentrum.cz/) and (https://docs.cerit-sc.cz/en/docs/platform/overview). 
-
-User requests should be directed by e-mail to meta@cesnet.cz.
-
-Additional details describing typical users’ scenarios and questions about legitimate use of MetaCentrum are summarized in a [Technical and Operational Rules under the Metacentrum AUP](policies/procedures). {/*(Technical terms, FAQ) – see https://owncloud.cesnet.cz/index.php/f/647812861 */}
 
 ### Rules for specific services
 
-Services might impose additional stipulations on their use, as below:
+Some services add their own rules on top of the ones above.
 
-* [MetaCentrum AI rules](https://docs.cerit-sc.cz/en/docs/ai-as-a-service/introduction#rules-of-use) 
-
-* Sensitive cloud rules (**TBA**)
-
-### Applicable service level agreements
-
-Although designed as highly available, robust, and secure, the MetaCentrum services are provided to our users without any warranty or commitment to a particular service level. MetaCentrum accepts no responsibility for the performance of the codes and services or for the correctness or completeness of the outputs and results obtained.
+| Service | Rules |
+| --- | --- |
+| AI services | [MetaCentrum AI rules](https://docs.cerit-sc.cz/en/docs/ai-as-a-service/introduction#rules-of-use) |
+| Sensitive cloud | To be announced |
 
 
 
-## Rules Governing Participating Sites
 
-MetaCentrum can integrate resources provided by external organizations, subject to the [terms for providers and participaring sites](policies/providers).
+### Personal data
 
-## Rules of Commercial Use of Computing Resources Provided through MetaCentrum
+CESNET processes your personal data as described in its [Personal Data Processing](https://www.cesnet.cz/en/gdpr) specification.
 
-[Terms for commercial usage](policies/commercial)
+## Participating sites and commercial use
+
+<Cards>
+
+  <Card title="Participating sites" icon={<Server />} href="policies/providers">
+    Terms for providers and participating sites that integrate their own computing or storage resources into MetaCentrum.
+  </Card>
+
+  <Card title="Commercial use" icon={<Briefcase />} href="policies/commercial">
+    Rules for using MetaCentrum resources for commercial work, which requires prior approval.
+  </Card>
+
+</Cards>
+
+
+ ## Security
+
+You are responsible for the security of your account:
+
+- **Never share** your account, username, password, SSH keys or API keys.
+- Use a strong Kerberos password, and change it as soon as possible if it may have been compromised.
+- Report suspicious activity, such as files appearing or disappearing or unknown processes running under your identity, and any suspected security incident to [abuse@metacentrum.cz](mailto:abuse@metacentrum.cz).
+
+The full rules are in [Security](./account#security) on the Account page.
+
+
+## Service level agreements
+
+<Callout type="warn" title="No warranty">
+
+MetaCentrum services are designed to be highly available, robust and secure, but they are provided **without any warranty or commitment to a particular service level**.
+
+MetaCentrum accepts no responsibility for the performance of codes and services, or for the correctness or completeness of the outputs and results you obtain.
+
+</Callout>
+
+
+## Documentation and help
+
+- **User documentation:** [docs.metacentrum.cz](https://docs.metacentrum.cz/) (this site) and [docs.cerit-sc.cz](https://docs.cerit-sc.cz/en/docs/platform/overview).
+- **Questions and requests:** e-mail [meta@cesnet.cz](mailto:meta@cesnet.cz). 
+
+
+
+
 
